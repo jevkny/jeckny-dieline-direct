@@ -1,9 +1,9 @@
 ---
-name: jeckny-dieline-extract
+name: jeckny-dieline-direct
 description: When the user sends a Pacdora dieline page URL and asks for SVG, automatically open the authorized page, extract its live dieline SVG geometry and send the matching editable SVG file. Trigger on 发链接提取刀版、网页转SVG、自动获取刀版.
 ---
 
-# URL to matching dieline SVG
+# JECKNY 刀版直取
 
 ## Default workflow
 
