@@ -1,0 +1,4 @@
+interface:
+  display_name: "JECKNY Dieline Extract"
+  short_description: "Extract editable packaging dieline SVG paths"
+  default_prompt: "Extract the authorized webpage dieline to SVG."
